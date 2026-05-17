@@ -4,5 +4,5 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: "/auto-rent-premium/",
+  base: "/CAR_BEST_SELLER/",
 });
